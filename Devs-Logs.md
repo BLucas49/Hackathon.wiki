@@ -14,10 +14,11 @@ Notre projet est basé sur une architecture en microservices, Comprenant les pri
 
 ### Diagramme d'Architecture
 
-![Diagramme d'Architecture](lien-du-diagramme.png)
+<img width="492" alt="Capture d’écran 2024-01-11 à 15 34 23" src="https://github.com/Ylucasb/Hackathon/assets/112933177/985d7e98-81d2-41dd-8961-b9ae7c2ab8fe">
 
 
 ## Installation et Configuration
+
 
 Suivez ces étapes pour configurer l'environnement de développement sur votre machine :
 
@@ -28,7 +29,7 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 
 ### Instructions d'Installation
 
-1. Clonez le dépôt depuis GitHub :
+- Clonez le dépôt depuis GitHub :
    ```bash
    git clone https://github.com/Ylucasb/Hackathon.git
  
@@ -71,5 +72,3 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - **Description :** Permet de se connecter depuis le site internet de manière sécuriser 
 - **Paramètres :** Prend en paramètre une adresse email et un mot de passe
 - **Réponse :** Retourne un JWT token
-
-
