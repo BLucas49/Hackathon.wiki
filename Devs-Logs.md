@@ -47,3 +47,30 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - `npm install js-cookie`
 - `npm install axios`
 - `npm run dev` (lancement serveur)
+
+
+## API et Routes
+
+### Routes Principales
+
+#### `GET /isAdmin`
+
+- **Description :** Permet de savoir si l'utilisateur connecter est chef d'un groupe ou non
+- **Réponse :** Retourne en format json true si l'utilisateur est un chef d'équipe et false si il ne l'es pas
+
+#### `GET /isLeader`
+
+- **Description :** Permet de savoir si l'utilisateur connecter est administrateur ou non
+- **Réponse :** Retourne en format json true si l'utilisateur est un administrateur et false si il ne l'es pas
+
+#### `GET /admin/salles`
+
+- **Description :** Récupère la liste complète des salles avec des détails administratifs.
+- **Paramètres :** Requiert des droits d'administration.
+- **Réponse :** Retourne un tableau JSON avec des informations détaillées sur chaque salle.
+
+#### `POST /admin/salles/nouvelle`
+
+- **Description :** Ajoute une nouvelle salle à la base de données.
+- **Paramètres :** Les détails de la nouvelle salle dans le corps de la requête.
+- **Réponse :** Retourne un statut de réussite avec l'ID de la nouvelle salle.
