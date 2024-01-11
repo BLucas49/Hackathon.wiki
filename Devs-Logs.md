@@ -15,3 +15,20 @@ Notre projet est basé sur une architecture en microservices, comprenant les pri
 ### Diagramme d'Architecture
 
 ![Diagramme d'Architecture](lien-du-diagramme.png)
+
+
+## Installation et Configuration
+
+Suivez ces étapes pour configurer l'environnement de développement sur votre machine :
+
+### Prérequis
+
+- Node.js (version 14.x recommandée)
+- npm (gestionnaire de paquets Node.js)
+- PostgreSQL (version 13.x recommandée)
+
+### Instructions d'Installation
+
+1. Clonez le dépôt depuis GitHub :
+   ```bash
+   git clone https://github.com/votre-utilisateur/nom-du-projet.git
