@@ -4,7 +4,7 @@ Bienvenu dans le guide d'utilisation de notre service de répartition équitable
 
 ## Comment accéder au service
 
-1. Rendez-vous sur notre [site web](lien-du-service) et connectez-vous à l'aide de votre compte Ynov.
+1. Rendez-vous sur notre site web et connectez-vous à l'aide de votre compte Ynov.
 2. Si une salle vous est attribuée celle-ci devrait apparaitre dès votre connexion.
 
 ## Faire une demande de répartition de salle
@@ -13,8 +13,6 @@ Bienvenu dans le guide d'utilisation de notre service de répartition équitable
 2. Cliquez sur le bouton + en bas à droite pour commencer.
 2. Remplissez le formulaire avec les détails de votre demande, y compris la date et toute information supplémentaire pertinente.
 3. Soumettez votre demande.
-
-![Capture d'écran du formulaire de demande](lien-de-la-capture-d-ecran.png)
 
 
 ## Besoin d'aide ?
