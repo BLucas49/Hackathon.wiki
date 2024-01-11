@@ -32,3 +32,19 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
    ```bash
    git clone https://github.com/Ylucasb/Hackathon.git
  
+### Lancement back
+- `cd Back/`
+- `npm init -y`
+- rajouter : "type": "module" dans le fichier /Back/package.json
+- `npm install express --save`
+- `npm install cors`
+- `npm install sqlite3`
+- `node ./Server/server.js` (lancement serveur)
+
+### Lancement front
+- `cd Front/`
+- `npm install vite`
+- `npm install react-router-dom`
+- `npm install js-cookie`
+- `npm install axios`
+- `npm run dev` (lancement serveur)
