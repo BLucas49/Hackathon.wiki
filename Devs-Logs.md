@@ -41,6 +41,7 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - `npm install sqlite3`
 - `npm install helmet`
 - `npm install joi`
+- `npm Install node-schedule`
 - `node ./Server/server.js` (lancement serveur)
 
 ### Lancement front
