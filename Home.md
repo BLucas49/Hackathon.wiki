@@ -1,0 +1,24 @@
+# Guide d'Utilisation
+
+Bienvenue dans le guide d'utilisation de notre service de répartition équitable des salles afin de permettre a tous les étudiant d'ynov d'être dans une salle approprié a leurs besoins. Ce guide vous expliquera comment utiliser le service de manière efficace pour garantir une répartition équitable des salles de classe en fonction des besoin de chacun.
+
+## Comment accéder au service
+
+1. Rendez-vous sur notre [site web](lien-du-service) et connectez-vous a l'aide de votre compte Ynov.
+2. Si une salle vous est attribuer celle si devrais apparaitre des votre connexion.
+
+## Faire une demande de répartition de salle
+
+1. Seul les Chef de projet peuvent effectuer une demande.
+2. Cliquez sur le bouton + en bas a droite pour commencer.
+2. Remplissez le formulaire avec les détails de votre demande, y compris la date et toute information supplémentaire pertinente.
+3. Soumettez votre demande.
+
+![Capture d'écran du formulaire de demande](lien-de-la-capture-d-ecran.png)
+
+
+## Besoin d'aide ?
+
+Si vous rencontrez des problèmes ou avez des questions, n'hésitez pas à contacter notre support à l'adresse [support@ynov.com](mailto:support@ynov.com) ou via le formulaire de contact sur le site.
+
+Nous sommes là pour vous aider à optimiser la répartition des salles de classe et à rendre votre expérience aussi fluide que possible.
