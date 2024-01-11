@@ -63,10 +63,10 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - **Description :** Permet de savoir si l'utilisateur connecter est administrateur ou non
 - **Réponse :** Retourne en format json true si l'utilisateur est un administrateur et false si il ne l'es pas
 
-#### `POST /exemple`
+#### `POST /Connection`
 
-- **Description :** Récupère la liste complète des salles avec des détails administratifs.
-- **Paramètres :** Requiert des droits d'administration.
-- **Réponse :** Retourne un tableau JSON avec des informations détaillées sur chaque salle.
+- **Description :** Permet de se connecter depuis le site internet de manière sécuriser 
+- **Paramètres :** Prend en paramètre une adresse email et un mot de passe
+- **Réponse :** Retourne un JWT token
 
 
