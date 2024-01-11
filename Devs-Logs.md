@@ -23,12 +23,12 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 
 ### Prérequis
 
-- Node.js (version 14.x recommandée)
+- Node.js (version 14.18.0 recommandée)
 - npm (gestionnaire de paquets Node.js)
-- PostgreSQL (version 13.x recommandée)
 
 ### Instructions d'Installation
 
 1. Clonez le dépôt depuis GitHub :
    ```bash
-   git clone https://github.com/votre-utilisateur/nom-du-projet.git
+   git clone https://github.com/Ylucasb/Hackathon.git
+ 
