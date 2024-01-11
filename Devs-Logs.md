@@ -36,8 +36,11 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - `cd Back/`
 - `npm init -y`
 - rajouter : "type": "module" dans le fichier /Back/package.json
+- `npm install express`
 - `npm install cors`
 - `npm install sqlite3`
+- `npm install helmet`
+- `npm install joi`
 - `node ./Server/server.js` (lancement serveur)
 
 ### Lancement front
@@ -47,7 +50,6 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - `npm install js-cookie`
 - `npm install axios`
 - `npm run dev` (lancement serveur)
-
 
 ## API et Routes
 
