@@ -63,14 +63,10 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - **Description :** Permet de savoir si l'utilisateur connecter est administrateur ou non
 - **Réponse :** Retourne en format json true si l'utilisateur est un administrateur et false si il ne l'es pas
 
-#### `GET /admin/salles`
+#### `POST /exemple`
 
 - **Description :** Récupère la liste complète des salles avec des détails administratifs.
 - **Paramètres :** Requiert des droits d'administration.
 - **Réponse :** Retourne un tableau JSON avec des informations détaillées sur chaque salle.
 
-#### `POST /admin/salles/nouvelle`
 
-- **Description :** Ajoute une nouvelle salle à la base de données.
-- **Paramètres :** Les détails de la nouvelle salle dans le corps de la requête.
-- **Réponse :** Retourne un statut de réussite avec l'ID de la nouvelle salle.
