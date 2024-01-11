@@ -36,7 +36,6 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - `cd Back/`
 - `npm init -y`
 - rajouter : "type": "module" dans le fichier /Back/package.json
-- `npm install express --save`
 - `npm install cors`
 - `npm install sqlite3`
 - `node ./Server/server.js` (lancement serveur)
