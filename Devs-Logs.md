@@ -1,15 +1,15 @@
-# Documentation pour les Développeurs
+# Documentation pour les développeurs
 
 Bienvenue dans la documentation technique du projet de répartition équitable des salles. Cette section est destinée aux développeurs qui souhaitent comprendre l'architecture du projet et contribuer à son développement.
 
-## Architecture du Projet
+## Architecture du projet
 
 ### Composants Principaux
 
-Notre projet est basé sur une architecture en microservices, comprenant les principaux composants suivants :
+Notre projet est basé sur une architecture en microservices, Comprenant les principaux composants suivants :
 
 - **Frontend :** Développé en React.js et vite avec axios, responsable de l'interface utilisateur.
-- **Backend :** Construit avec Node.js v18.14.0 et Express, gère la logique métier.
+- **Backend :** Construit avec Node.js v18.14.0 et Express, responsable de l'API.
 - **Base de Données :** sqlite3 est utilisé pour stocker les données de manière persistante.
 
 ### Diagramme d'Architecture
@@ -56,12 +56,12 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 #### `GET /isAdmin`
 
 - **Description :** Permet de savoir si l'utilisateur connecter est chef d'un groupe ou non
-- **Réponse :** Retourne en format json true si l'utilisateur est un chef d'équipe et false si il ne l'es pas
+- **Réponse :** Retourne en format json true si l'utilisateur est un chef d'équipe et false s'il les pas
 
 #### `GET /isLeader`
 
 - **Description :** Permet de savoir si l'utilisateur connecter est administrateur ou non
-- **Réponse :** Retourne en format json true si l'utilisateur est un administrateur et false si il ne l'es pas
+- **Réponse :** Retourne en format json true si l'utilisateur est un administrateur et false s'il les pas
 
 #### `POST /Connection`
 
