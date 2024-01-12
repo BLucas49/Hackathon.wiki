@@ -14,6 +14,10 @@ Bienvenu dans le guide d'utilisation de notre service de répartition équitable
 2. Remplissez le formulaire avec les détails de votre demande, y compris la date et toute information supplémentaire pertinente.
 3. Soumettez votre demande.
 
+## Accéder les problèmes lors de la répartition des salles
+
+1. Seuls les membre de l'administration peuvent accéder a ces informations.
+2. Ils se situe sur la page problème en cliquant sur problème sur la bar de navigation situer en haut de la page.
 
 ## Besoin d'aide ?
 
