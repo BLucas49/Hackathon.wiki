@@ -22,26 +22,26 @@ Notre projet est basé sur une architecture en microservices, Comprenant les pri
 La structure du projet suit une organisation logique pour faciliter la navigation et la maintenance du code.
 
 #### `Back/`
-- `Database/` : Contient l'ensemble des fichier utilisant uniquement la base de donnée
-- `Init/` : Contient les fichier relatif a la création de la base de donnée et au seeding de celle-ci 
-- `Server/` : Contient tous les fichier relatif au server 
-   - `Routes/` : Contient la gestion des routes de l'API 
-      - `handler/` : Contient les fichier de chacune des routes de l'API
+- `Database/` : Contient l'ensemble des fichiers utilisant uniquement la base de données
+- `Init/` : Contient le fichier relatif a la création de la base de données et au seeding de celle-ci 
+- `Server/` : Contient tous les fichiers relatifs au serveur 
+   - `Routes/` : Contient la gestion des routes de l'API
+      - `handler/` : Contient les fichiers de chacune des routes de l'API
       - `routes.js` : Fichier contenant l'ensemble des routes
    - `Secrutiy/` : Contient la gestion d'authentification des utilisateurs
-   - `server.js` : Fichier contenant la gestion complète du server de l'API
-- `Services/`: Contient l'ensemble des méthodes appeler dans les handler
+   - `server.js` : Fichier contenant la gestion complète du serveur de l'API
+- `Services/`: Contient l'ensemble des méthodes appelaient dans les handlers
 
 
 #### `Front/`
 - `public/` : Contient l'ensemble des images afficher sur le site web 
-- `src/` : Contient l'entièreté du server web  
-   - `components/` : Contient l'ensemble des composant des différentes pages du site web
-   - `constants/` : Contient des informations importante a la connexion du site web ver l'API et au démarrage du server web 
-   - `css/` : Contient l'ensemble des fichiers css des différentes pages du site web
-   - `services/` : Contient les méthodes de requêtes post
+- `src/` : Contient l'entièreté du serveur web  
+   - `components/` : Contient l'ensemble des composants des différentes pages du site web
+   - `constants/` : Contient des informations importantes a la connexion du site web vers l'API et au démarrage du server web 
+   - `css/` : Contient l'ensemble des fichiers Css des différentes pages du site web
+   - `services/` : Contient les méthodes de requête post
    - `static/` : Contient les logo et fond d'écran du site web 
-   - `views/` : Contient l'appel des différents composants pour chaque page du site web
+   - `views/` : Contient l'appelle des différents composants pour chaque page du site web
 
 ## Installation et Configuration
 
@@ -113,22 +113,22 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 
 #### `GET /admin`
 
-- **Description :** Permet de récupérer touts les problèmes et les reservation de salles seulement en tant qu'administrateur
-- **Réponse :** Retourne au format json de touts les problèmes et attribution de salles
+- **Description :** Permet de récupérer tous les problèmes et les réservations de salles seulement en tant qu'administrateur
+- **Réponse :** Retourne au format json de tous les problèmes et attribution de salles
 
 #### `GET /Issues`
 
-- **Description :** Permet de récupérer touts les problèmes ainsi que le nom groupe en ayant fait la demande 
-- **Réponse :** Retourne au format json des problèmes et le groupe qui en as fait la demande
+- **Description :** Permet de récupérer tous les problèmes ainsi que le nom groupe en ayant fait la demande 
+- **Réponse :** Retourne au format json des problèmes et le groupe qui en ont fait la demande
 
 #### `POST /request`
 
 - **Description :** Permet d'ajouter une demande de salle, disponible uniquement pour les chefs de projets 
-- **Paramètres :** Prend en paramètre le nombre de personne dans le projet, le nombre prise et d'ordinateur 3D nécessaire ainsi que la nécessité ou non d'un tableau blanc et d'un video projeteur et d'une note.
+- **Paramètres :** Prend en paramètre le nombre de personnes dans le projet, le nombre pris et d'ordinateur 3D nécessaire ainsi que la nécessité ou non d'un tableau blanc et d'un vidéo projeteur et d'une note.
 - **Réponse :** Retourne statue 201
 
 #### `POST /note`
 
-- **Description :** Permet d'ajouter une note a une demande d'allocation de salle
+- **Description :** Permet d'ajouter une note à une demande d'allocation de salle
 - **Paramètres :** Prend en paramètre une chaine de caractère 
 - **Réponse :** Retourne statue 
