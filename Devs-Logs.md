@@ -83,4 +83,20 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 #### `GET /allLocation`
 
 - **Description :** Permet de récupérer toutes les attributions de salles par les administrateurs
-- **Réponse :** Retourne au format json toutes les attributions de salles 
+- **Réponse :** Retourne au format json de toutes les attributions de salles 
+
+#### `GET /admin`
+
+- **Description :** Permet de récupérer touts les problèmes et les reservation de salles seulement en tant qu'administrateur
+- **Réponse :** Retourne au format json de touts les problèmes et attribution de salles
+
+#### `GET /Issues`
+
+- **Description :** Permet de récupérer touts les problèmes ainsi que le nom groupe en ayant fait la demande 
+- **Réponse :** Retourne au format json des problèmes et le groupe qui en as fait la demande
+
+#### `POST /request`
+
+- **Description :** Permet d'ajouter une demande de salle, disponible uniquement pour les chefs de projets 
+- **Paramètres :** Prend en paramètre le nombre de personne dans le projet, le nombre prise et d'ordinateur 3D nécessaire ainsi que la nécessité ou non d'un tableau blanc et d'un video projeteur et d'une note.
+- **Réponse :** Retourne statue 201
