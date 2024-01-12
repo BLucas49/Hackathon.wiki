@@ -75,12 +75,12 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - **Paramètres :** Prend en paramètre une adresse email et un mot de passe
 - **Réponse :** Retourne un JWT token
 
-### `GET /location`
+#### `GET /location`
 
 - **Description :** Permet de récupérer la salle attribuer a l'utilisateur connecter 
 - **Réponse :** Retourne au format json la salle de l'utilisateur connecter
 
-### `GET /allLocation`
+#### `GET /allLocation`
 
 - **Description :** Permet de récupérer toutes les attributions de salles par les administrateurs
 - **Réponse :** Retourne au format json toutes les attributions de salles 
