@@ -17,6 +17,32 @@ Notre projet est basé sur une architecture en microservices, Comprenant les pri
 <img width="492" alt="Capture d’écran 2024-01-11 à 15 34 23" src="https://github.com/Ylucasb/Hackathon/assets/112933177/985d7e98-81d2-41dd-8961-b9ae7c2ab8fe">
 
 
+### Organisation des Fichiers
+
+La structure du projet suit une organisation logique pour faciliter la navigation et la maintenance du code.
+
+#### `Back/`
+- `Database/` : Contient l'ensemble des fichier utilisant uniquement la base de donnée
+- `Init/` : Contient les fichier relatif a la création de la base de donnée et au seeding de celle-ci 
+- `Server/` : Contient tous les fichier relatif au server 
+   - `Routes/` : Contient la gestion des routes de l'API 
+      - `handler/` : Contient les fichier de chacune des routes de l'API
+      - `routes.js` : Fichier contenant l'ensemble des routes
+   - `Secrutiy/` : Contient la gestion d'authentification des utilisateurs
+   - `server.js` : Fichier contenant la gestion complète du server de l'API
+- `Services/`: Contient l'ensemble des méthodes appeler dans les handler
+
+
+#### `Front/`
+- `public/` : Contient l'ensemble des images afficher sur le site web 
+- `src/` : Contient l'entièreté du server web  
+   - `components/` : Contient l'ensemble des composant des différentes pages du site web
+   - `constants/` : Contient des informations importante a la connexion du site web ver l'API et au démarrage du server web 
+   - `css/` : Contient l'ensemble des fichiers css des différentes pages du site web
+   - `services/` : Contient les méthodes de requêtes post
+   - `static/` : Contient les logo et fond d'écran du site web 
+   - `views/` : Contient l'appel des différents composants pour chaque page du site web
+
 ## Installation et Configuration
 
 
