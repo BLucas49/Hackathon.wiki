@@ -42,7 +42,9 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - `npm install sqlite3`
 - `npm install helmet`
 - `npm install joi`
-- `npm Install node-schedule`
+- `npm install node-schedule`
+- `node init.js`
+- `node seeder.js`
 - `node ./Server/server.js` (lancement serveur)
 
 ### Lancement front
@@ -72,3 +74,13 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - **Description :** Permet de se connecter depuis le site internet de manière sécuriser 
 - **Paramètres :** Prend en paramètre une adresse email et un mot de passe
 - **Réponse :** Retourne un JWT token
+
+### `GET /location`
+
+- **Description :** Permet de récupérer la salle attribuer a l'utilisateur connecter 
+- **Réponse :** Retourne au format json la salle de l'utilisateur connecter
+
+### `GET /allLocation`
+
+- **Description :** Permet de récupérer toutes les attributions de salles par les administrateurs
+- **Réponse :** Retourne au format json toutes les attributions de salles 
