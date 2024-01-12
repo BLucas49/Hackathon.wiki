@@ -43,8 +43,8 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - `npm install helmet`
 - `npm install joi`
 - `npm install node-schedule`
-- `node init.js`
-- `node seeder.js`
+- `node ./Init/init.js`
+- `node ./Init/seeder.js`
 - `node ./Server/server.js` (lancement serveur)
 
 ### Lancement front
@@ -100,3 +100,9 @@ Suivez ces étapes pour configurer l'environnement de développement sur votre m
 - **Description :** Permet d'ajouter une demande de salle, disponible uniquement pour les chefs de projets 
 - **Paramètres :** Prend en paramètre le nombre de personne dans le projet, le nombre prise et d'ordinateur 3D nécessaire ainsi que la nécessité ou non d'un tableau blanc et d'un video projeteur et d'une note.
 - **Réponse :** Retourne statue 201
+
+#### `POST /note`
+
+- **Description :** Permet d'ajouter une note a une demande d'allocation de salle
+- **Paramètres :** Prend en paramètre une chaine de caractère 
+- **Réponse :** Retourne statue 
